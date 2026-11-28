@@ -1,0 +1,4 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';import {buildCascadeTower} from './test2-recursive.mjs';
+const text=fs.readFileSync('test2-recursive-app.js','utf8'),scope={};vm.runInNewContext(text.slice(text.indexOf('const base='),text.indexOf('const settings='))+';globalThis.presets=presets;',scope);
+const data=JSON.parse(fs.readFileSync('test2-rules.json')),signatures=new Set();
+for(const p of scope.presets){const frames=buildCascadeTower(data,p),m=frames.at(-1);for(const frame of frames){for(const f of frame.after){const [a,b,c]=f.map(i=>frame.vertices[i]),u=b.map((v,i)=>v-a[i]),v=c.map((v,i)=>v-a[i]);assert(Math.hypot(u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0])>1e-10,p.name);}}signatures.add(JSON.stringify(m.vertices));console.log(p.name,m.label,m.after.length);}assert.equal(signatures.size,12);console.log('PASS: 12 distinct meshes, nondegenerate triangles in every stage.');

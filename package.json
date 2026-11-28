@@ -1,0 +1,10 @@
+{
+  "name": "gothic-spires",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8082 --bind 127.0.0.1",
+    "test": "node test2-recursive.test.mjs && node test2-dynamic.test.mjs && node test2-symmetry.test.mjs"
+  }
+}
