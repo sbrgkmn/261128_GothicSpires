@@ -1,19 +1,30 @@
 import {buildTower,mapCell} from './tower-sequence.mjs';
 const key=f=>[...f].sort((a,b)=>a-b).join(',');
 // Each peak owns a fixed attachment polygon and its own copy of the source sequence.
-export function developSpires(seed,{cycles=1}={}){
+export function developSpires(seed,{cycles=1,minPanelWidth=0,pairLimits=null}={}){
  if(!cycles)return [];
  const neighbors=new Map();for(const f of seed.after)for(const a of f){if(!neighbors.has(a))neighbors.set(a,new Set());for(const b of f)if(a!==b)neighbors.get(a).add(b);}
  const tips=new Set([...neighbors].filter(([i,ns])=>ns.size>=4&&seed.vertices[i][2]>seed.height*.45&&[...ns].every(j=>seed.vertices[j][2]<seed.vertices[i][2]-1e-8)).map(([i])=>i));
+ // Decide at whole-peak level, using an invariant measure shared by symmetry partners.
+ // Do not apply a full source motif to a cap whose narrowest panel is too small.
+ const candidateCount=tips.size;
+ if(minPanelWidth>0)for(const tip of [...tips]){
+  const widths=seed.after.filter(f=>f.includes(tip)).map(f=>{
+   const [a,b,c]=f.map(i=>seed.vertices[i]),u=b.map((x,k)=>x-a[k]),v=c.map((x,k)=>x-a[k]);
+   const twiceArea=Math.hypot(u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]);
+   return twiceArea/Math.max(Math.hypot(...u),Math.hypot(...v),Math.hypot(...b.map((x,k)=>x-c[k])));
+  });
+  if(Math.min(...widths)<seed.width*minPanelWidth-1e-9)tips.delete(tip);
+ }
  const source=buildTower({cycles,smooth:0,pinnacle:0}).frames.filter(f=>f.phase==='E'||f.phase==='C');
  const original=buildTower({cycles:0,smooth:0}).frames[0].solid.vertices;
  const patches=[],retained=[];
  for(const f of seed.after){const tip=f.find(i=>tips.has(i));if(tip===undefined){retained.push(f);continue;}const [a,b]=f.filter(i=>i!==tip);patches.push({tip,a,b,face:f});}
  let previous=seed;const frames=[];
- for(const step of source){
+ for(const [stageIndex,globalStep] of source.entries()){
   const vertices=seed.vertices.map(p=>[...p]),faces=[],registry=new Map(),sums=new Map(),boundary=new Map();
   const put=(k,p)=>{if(!registry.has(k)){registry.set(k,vertices.length);vertices.push([0,0,0]);sums.set(k,[]);}sums.get(k).push(p);return registry.get(k);};
-  for(const patch of patches){const {a,b,tip}=patch,M=vertices[a].map((v,i)=>(v+vertices[b][i])/2);
+  for(const patch of patches){const step=source[Math.min(stageIndex,2*(pairLimits?.[patch.tip]??cycles)-1)];const {a,b,tip}=patch,M=vertices[a].map((v,i)=>(v+vertices[b][i])/2);
    for(const corner of [a,b]){const target=[M,vertices[corner],vertices[tip]],ids=step.solid.vertices.map((p,i)=>{
     if(i===1)return corner;if(i===2)return tip;
     const d=step.solid.domains[i],weights=new Map([[a,d[0]*.5+(corner===a?d[1]:0)],[b,d[0]*.5+(corner===b?d[1]:0)],[tip,d[2]]]);
@@ -40,7 +51,7 @@ export function developSpires(seed,{cycles=1}={}){
    faces.push(...pieces);
   }
   const old=new Set(previous.after.map(f=>f.map(i=>previous.vertices[i].join(',')).sort().join('|')));
-  const m={...seed,vertices,after:faces,kinds:faces.map(()=> 'body'),roofCount:faces.length,added:faces.filter(f=>!old.has(f.map(i=>vertices[i].join(',')).sort().join('|'))),label:`Spire ${step.phase}${Math.floor(frames.length/2)+1}`,isolatedSpireCount:tips.size,newAxes:[]};frames.push(m);previous=m;
+  const m={...seed,vertices,after:faces,kinds:faces.map(()=> 'body'),roofCount:faces.length,added:faces.filter(f=>!old.has(f.map(i=>vertices[i].join(',')).sort().join('|'))),label:`Spire ${globalStep.phase}${Math.floor(frames.length/2)+1}`,isolatedSpireCount:tips.size,spireTipIds:[...tips],spirePairLimits:pairLimits,spireCandidates:candidateCount,minPanelWidth,newAxes:[]};frames.push(m);previous=m;
  }
  return frames;
 }

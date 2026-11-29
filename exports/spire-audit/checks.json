@@ -1,0 +1,24 @@
+{
+  "original": {
+    "triangles": 8248,
+    "slivers": 5768,
+    "degenerate": 0,
+    "nonmanifold": 0,
+    "spires": 49
+  },
+  "onePair": {
+    "triangles": 3736,
+    "slivers": 2312,
+    "degenerate": 0,
+    "nonmanifold": 0,
+    "spires": 5
+  },
+  "twoPairs": {
+    "triangles": 4024,
+    "slivers": 2312,
+    "degenerate": 0,
+    "nonmanifold": 0,
+    "spires": 5
+  },
+  "checks": "Fixed input vertices, nondegenerate triangles, edge incidence <=2, fourfold rotational and reflection symmetry passed. Self-intersections not tested."
+}

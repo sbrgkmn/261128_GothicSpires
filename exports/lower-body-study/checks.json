@@ -1,0 +1,14 @@
+{
+  "before": {
+    "triangles": 8248,
+    "lowerTriangles": 5776,
+    "lowerSlivers": 4144
+  },
+  "after": {
+    "triangles": 7016,
+    "lowerTriangles": 4568,
+    "lowerSlivers": 3040
+  },
+  "preservedSpireFaces": 5616,
+  "checks": "Exact spire face positions, fourfold rotation/reflection, positive areas, edge incidence <=2. Self intersections not tested."
+}
