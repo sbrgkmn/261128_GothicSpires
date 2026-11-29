@@ -1,0 +1,472 @@
+[
+  {
+    "label": "01",
+    "name": "Broad stepped crown",
+    "params": {
+      "sides": 4,
+      "proportion": 1.5,
+      "balance": 0.9,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.025,
+      "descent": 0.84,
+      "ePosition": 0.7,
+      "eIntensity": 2.3,
+      "eRotation": 0,
+      "cPosition": 0.25,
+      "cIntensity": -0.35,
+      "rhythm": 0,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/1.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/1.png",
+        "plan": "exports/diverse-gallery/1-plan.png",
+        "label": "Gallery form",
+        "triangles": 3280
+      }
+    ]
+  },
+  {
+    "label": "02",
+    "name": "Needle and deep necks",
+    "params": {
+      "sides": 4,
+      "proportion": 4,
+      "balance": 0.42,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.015,
+      "descent": 0.7,
+      "ePosition": 0.25,
+      "eIntensity": 0.55,
+      "eRotation": 0,
+      "cPosition": 0.75,
+      "cIntensity": 1.5,
+      "rhythm": 0,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/2.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/2.png",
+        "plan": "exports/diverse-gallery/2-plan.png",
+        "label": "Gallery form",
+        "triangles": 3304
+      }
+    ]
+  },
+  {
+    "label": "03",
+    "name": "High satellite crown",
+    "params": {
+      "sides": 4,
+      "proportion": 2.1,
+      "balance": 0.4,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.015,
+      "descent": 0.85,
+      "ePosition": 0.5,
+      "eIntensity": 1.9,
+      "eRotation": 0,
+      "cPosition": 0.5,
+      "cIntensity": 0.3,
+      "rhythm": 0,
+      "spireCycles": 2,
+      "secondaryRise": 1.4
+    },
+    "model": "exports/diverse-gallery/3.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/3.png",
+        "plan": "exports/diverse-gallery/3-plan.png",
+        "label": "Gallery form",
+        "triangles": 2464
+      }
+    ]
+  },
+  {
+    "label": "04",
+    "name": "Compact tiered lantern",
+    "params": {
+      "sides": 4,
+      "proportion": 1.9,
+      "balance": 0.95,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.008,
+      "descent": 0.7,
+      "ePosition": 0.75,
+      "eIntensity": 0.35,
+      "eRotation": 0,
+      "cPosition": 0.5,
+      "cIntensity": -0.6,
+      "rhythm": 0,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/4.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/4.png",
+        "plan": "exports/diverse-gallery/4-plan.png",
+        "label": "Gallery form",
+        "triangles": 4184
+      }
+    ]
+  },
+  {
+    "label": "05",
+    "name": "Long forked shoulders",
+    "params": {
+      "sides": 4,
+      "proportion": 2.7,
+      "balance": 0.58,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.02,
+      "descent": 0.83,
+      "ePosition": 0.22,
+      "eIntensity": 2.4,
+      "eRotation": 0.8,
+      "cPosition": 0.72,
+      "cIntensity": 1.25,
+      "rhythm": 0,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/5.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/5.png",
+        "plan": "exports/diverse-gallery/5-plan.png",
+        "label": "Gallery form",
+        "triangles": 3784
+      }
+    ]
+  },
+  {
+    "label": "06",
+    "name": "Dense descending buttresses",
+    "params": {
+      "sides": 4,
+      "proportion": 2.2,
+      "balance": 0.85,
+      "cycles": 4,
+      "growthStart": 3,
+      "minimum": 0.025,
+      "descent": 0.7,
+      "ePosition": 0.5,
+      "eIntensity": 1,
+      "eRotation": 0,
+      "cPosition": 0.5,
+      "cIntensity": 1.2,
+      "rhythm": 0,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/6.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/6.png",
+        "plan": "exports/diverse-gallery/6-plan.png",
+        "label": "Gallery form",
+        "triangles": 3408
+      }
+    ]
+  },
+  {
+    "label": "07",
+    "name": "Open branching needles",
+    "params": {
+      "sides": 4,
+      "proportion": 3,
+      "balance": 0.58,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.02,
+      "descent": 0.7,
+      "ePosition": 0.65,
+      "eIntensity": 2.2,
+      "eRotation": 0,
+      "cPosition": 0.2,
+      "cIntensity": 1.45,
+      "rhythm": 0.75,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/7.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/7.png",
+        "plan": "exports/diverse-gallery/7-plan.png",
+        "label": "Gallery form",
+        "triangles": 3096
+      }
+    ]
+  },
+  {
+    "label": "08",
+    "name": "Full tapering shoulders",
+    "params": {
+      "sides": 4,
+      "proportion": 2.8,
+      "balance": 0.58,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.012,
+      "descent": 0.5,
+      "ePosition": 0.3,
+      "eIntensity": 1.2,
+      "eRotation": 0,
+      "cPosition": 0.5,
+      "cIntensity": -0.7,
+      "rhythm": 0,
+      "spireCycles": 2,
+      "cRegional": -0.4
+    },
+    "model": "exports/diverse-gallery/8.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/8.png",
+        "plan": "exports/diverse-gallery/8-plan.png",
+        "label": "Gallery form",
+        "triangles": 4016
+      }
+    ]
+  },
+  {
+    "label": "09",
+    "name": "Low mountain cluster",
+    "params": {
+      "sides": 3,
+      "proportion": 1.15,
+      "balance": 0.85,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.025,
+      "descent": 0.7,
+      "ePosition": 0.7,
+      "eIntensity": 2.4,
+      "eRotation": 0,
+      "cPosition": 0.5,
+      "cIntensity": 0.55,
+      "rhythm": 0,
+      "spireCycles": 2,
+      "secondaryRise": 0.8
+    },
+    "model": "exports/diverse-gallery/9.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/9.png",
+        "plan": "exports/diverse-gallery/9-plan.png",
+        "label": "Gallery form",
+        "triangles": 2700
+      }
+    ]
+  },
+  {
+    "label": "10",
+    "name": "Terminal branching spire",
+    "params": {
+      "sides": 4,
+      "proportion": 3.5,
+      "balance": 0.58,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.015,
+      "descent": 0.48,
+      "ePosition": 0.2,
+      "eIntensity": 1.8,
+      "eRotation": 0,
+      "cPosition": 0.8,
+      "cIntensity": 0.8,
+      "rhythm": -0.4,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/10.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/10.png",
+        "plan": "exports/diverse-gallery/10-plan.png",
+        "label": "Gallery form",
+        "triangles": 3920
+      }
+    ]
+  },
+  {
+    "label": "11",
+    "name": "Alternating broad tiers",
+    "params": {
+      "sides": 4,
+      "proportion": 2.4,
+      "balance": 0.8,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.025,
+      "descent": 0.7,
+      "ePosition": 0.65,
+      "eIntensity": 1.5,
+      "eRotation": -0.75,
+      "cPosition": 0.3,
+      "cIntensity": 0.25,
+      "rhythm": 1,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/11.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/11.png",
+        "plan": "exports/diverse-gallery/11-plan.png",
+        "label": "Gallery form",
+        "triangles": 2920
+      }
+    ]
+  },
+  {
+    "label": "12",
+    "name": "Five pointed crown",
+    "params": {
+      "sides": 5,
+      "proportion": 1.6,
+      "balance": 0.45,
+      "cycles": 3,
+      "growthStart": 1,
+      "minimum": 0.015,
+      "descent": 0.82,
+      "ePosition": 0.5,
+      "eIntensity": 1.9,
+      "eRotation": 0,
+      "cPosition": 0.5,
+      "cIntensity": 1.4,
+      "rhythm": 0,
+      "spireCycles": 2,
+      "secondaryRise": 1.25
+    },
+    "model": "exports/diverse-gallery/12.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/12.png",
+        "plan": "exports/diverse-gallery/12-plan.png",
+        "label": "Gallery form",
+        "triangles": 3000
+      }
+    ]
+  },
+  {
+    "label": "13",
+    "name": "Narrow clustered pinnacle",
+    "params": {
+      "sides": 6,
+      "proportion": 3.8,
+      "balance": 0.7,
+      "cycles": 3,
+      "growthStart": 1,
+      "minimum": 0.015,
+      "descent": 0.7,
+      "ePosition": 0.7,
+      "eIntensity": 0.4,
+      "eRotation": 0,
+      "cPosition": 0.5,
+      "cIntensity": 0.2,
+      "rhythm": 0,
+      "spireCycles": 2,
+      "secondaryRise": 0.65
+    },
+    "model": "exports/diverse-gallery/13.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/13.png",
+        "plan": "exports/diverse-gallery/13-plan.png",
+        "label": "Gallery form",
+        "triangles": 3084
+      }
+    ]
+  },
+  {
+    "label": "14",
+    "name": "Swept branching tiers",
+    "params": {
+      "sides": 4,
+      "proportion": 1.8,
+      "balance": 0.58,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.025,
+      "descent": 0.6,
+      "ePosition": 0.3,
+      "eIntensity": 2.4,
+      "eRotation": -1,
+      "cPosition": 0.65,
+      "cIntensity": 1.3,
+      "rhythm": -0.8,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/14.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/14.png",
+        "plan": "exports/diverse-gallery/14-plan.png",
+        "label": "Gallery form",
+        "triangles": 3064
+      }
+    ]
+  },
+  {
+    "label": "15",
+    "name": "Broad base slender crown",
+    "params": {
+      "sides": 4,
+      "proportion": 3.3,
+      "balance": 0.4,
+      "cycles": 3,
+      "growthStart": 2,
+      "minimum": 0.045,
+      "descent": 0.5,
+      "ePosition": 0.8,
+      "eIntensity": 2.3,
+      "eRotation": 0,
+      "cPosition": 0.2,
+      "cIntensity": -0.3,
+      "rhythm": 0,
+      "spireCycles": 2
+    },
+    "model": "exports/diverse-gallery/15.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/15.png",
+        "plan": "exports/diverse-gallery/15-plan.png",
+        "label": "Gallery form",
+        "triangles": 3808
+      }
+    ]
+  },
+  {
+    "label": "16",
+    "name": "Staggered split crown",
+    "params": {
+      "sides": 4,
+      "proportion": 2.6,
+      "balance": 0.65,
+      "cycles": 4,
+      "growthStart": 1,
+      "minimum": 0.018,
+      "descent": 0.7,
+      "ePosition": 0.35,
+      "eIntensity": 1.8,
+      "eRotation": 0,
+      "cPosition": 0.75,
+      "cIntensity": 1.3,
+      "rhythm": 0.9,
+      "spireCycles": 2,
+      "secondaryRise": 1
+    },
+    "model": "exports/diverse-gallery/16.json",
+    "items": [
+      {
+        "image": "exports/diverse-gallery/16.png",
+        "plan": "exports/diverse-gallery/16-plan.png",
+        "label": "Gallery form",
+        "triangles": 4160
+      }
+    ]
+  }
+]

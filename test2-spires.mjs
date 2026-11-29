@@ -1,10 +1,10 @@
 import {buildTower,mapCell} from './tower-sequence.mjs';
 const key=f=>[...f].sort((a,b)=>a-b).join(',');
 // Each peak owns a fixed attachment polygon and its own copy of the source sequence.
-export function developSpires(seed,{cycles=1,minPanelWidth=0,pairLimits=null}={}){
+export function developSpires(seed,{cycles=1,minPanelWidth=0,pairLimits=null,pinnacleNeck=0,minPeakHeight=.45}={}){
  if(!cycles)return [];
  const neighbors=new Map();for(const f of seed.after)for(const a of f){if(!neighbors.has(a))neighbors.set(a,new Set());for(const b of f)if(a!==b)neighbors.get(a).add(b);}
- const tips=new Set([...neighbors].filter(([i,ns])=>ns.size>=4&&seed.vertices[i][2]>seed.height*.45&&[...ns].every(j=>seed.vertices[j][2]<seed.vertices[i][2]-1e-8)).map(([i])=>i));
+ const tips=new Set([...neighbors].filter(([i,ns])=>ns.size>=4&&seed.vertices[i][2]>seed.height*minPeakHeight&&[...ns].every(j=>seed.vertices[j][2]<seed.vertices[i][2]-1e-8)).map(([i])=>i));
  // Decide at whole-peak level, using an invariant measure shared by symmetry partners.
  // Do not apply a full source motif to a cap whose narrowest panel is too small.
  const candidateCount=tips.size;
@@ -15,6 +15,13 @@ export function developSpires(seed,{cycles=1,minPanelWidth=0,pairLimits=null}={}
    return twiceArea/Math.max(Math.hypot(...u),Math.hypot(...v),Math.hypot(...b.map((x,k)=>x-c[k])));
   });
   if(Math.min(...widths)<seed.width*minPanelWidth-1e-9)tips.delete(tip);
+ }
+ // Optional gallery treatment: a fixed-foot shoulder band supports a narrower cap.
+ if(pinnacleNeck>0){
+  const vertices=seed.vertices.map(p=>[...p]),rings=new Map(),faces=[];
+  for(const tip of tips){const T=vertices[tip],ns=[...neighbors.get(tip)],radius=Math.max(...ns.map(id=>Math.hypot(vertices[id][0]-T[0],vertices[id][1]-T[1]))),rise=Math.max(...ns.map(id=>T[2]-vertices[id][2]));const strength=pinnacleNeck*Math.min(1,Math.max(.25,radius/Math.max(.0001,rise)*2));const ring=new Map();for(const id of ns){const A=vertices[id],retain=.72-.34*strength;ring.set(id,vertices.push([T[0]+(A[0]-T[0])*retain,T[1]+(A[1]-T[1])*retain,A[2]+(T[2]-A[2])*.22])-1);}rings.set(tip,ring);}
+  for(const f of seed.after){const j=f.findIndex(id=>tips.has(id));if(j<0){faces.push([...f]);continue;}const tip=f[j],a=f[(j+1)%3],b=f[(j+2)%3],ring=rings.get(tip),u=ring.get(a),v=ring.get(b);const c=vertices.push([0,1,2].map(k=>(vertices[a][k]+vertices[b][k]+vertices[u][k]+vertices[v][k])/4))-1;faces.push([tip,u,v],[a,b,c],[b,v,c],[v,u,c],[u,a,c]);}
+  return developSpires({...seed,vertices,after:faces},{cycles,minPanelWidth,pairLimits,pinnacleNeck:0,minPeakHeight});
  }
  const source=buildTower({cycles,smooth:0,pinnacle:0}).frames.filter(f=>f.phase==='E'||f.phase==='C');
  const original=buildTower({cycles:0,smooth:0}).frames[0].solid.vertices;

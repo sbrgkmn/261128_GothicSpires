@@ -1,0 +1,130 @@
+[
+  {
+    "id": "01",
+    "before": 1584,
+    "after": 3280,
+    "peaksBefore": 41,
+    "peaksAfter": 41,
+    "degenerate": 0
+  },
+  {
+    "id": "02",
+    "before": 936,
+    "after": 3304,
+    "peaksBefore": 41,
+    "peaksAfter": 41,
+    "degenerate": 0
+  },
+  {
+    "id": "03",
+    "before": 1408,
+    "after": 2464,
+    "peaksBefore": 41,
+    "peaksAfter": 41,
+    "degenerate": 0
+  },
+  {
+    "id": "04",
+    "before": 704,
+    "after": 4184,
+    "peaksBefore": 21,
+    "peaksAfter": 97,
+    "degenerate": 0
+  },
+  {
+    "id": "05",
+    "before": 1976,
+    "after": 3784,
+    "peaksBefore": 41,
+    "peaksAfter": 41,
+    "degenerate": 0
+  },
+  {
+    "id": "06",
+    "before": 1256,
+    "after": 3408,
+    "peaksBefore": 77,
+    "peaksAfter": 145,
+    "degenerate": 0
+  },
+  {
+    "id": "07",
+    "before": 1272,
+    "after": 3096,
+    "peaksBefore": 41,
+    "peaksAfter": 41,
+    "degenerate": 0
+  },
+  {
+    "id": "08",
+    "before": 912,
+    "after": 4016,
+    "peaksBefore": 41,
+    "peaksAfter": 81,
+    "degenerate": 0
+  },
+  {
+    "id": "09",
+    "before": 1398,
+    "after": 2700,
+    "peaksBefore": 31,
+    "peaksAfter": 31,
+    "degenerate": 0
+  },
+  {
+    "id": "10",
+    "before": 968,
+    "after": 3920,
+    "peaksBefore": 49,
+    "peaksAfter": 89,
+    "degenerate": 0
+  },
+  {
+    "id": "11",
+    "before": 1528,
+    "after": 2920,
+    "peaksBefore": 49,
+    "peaksAfter": 49,
+    "degenerate": 0
+  },
+  {
+    "id": "12",
+    "before": 1160,
+    "after": 3000,
+    "peaksBefore": 51,
+    "peaksAfter": 51,
+    "degenerate": 0
+  },
+  {
+    "id": "13",
+    "before": 1128,
+    "after": 3084,
+    "peaksBefore": 61,
+    "peaksAfter": 61,
+    "degenerate": 0
+  },
+  {
+    "id": "14",
+    "before": 1688,
+    "after": 3064,
+    "peaksBefore": 41,
+    "peaksAfter": 41,
+    "degenerate": 0
+  },
+  {
+    "id": "15",
+    "before": 3016,
+    "after": 3808,
+    "peaksBefore": 177,
+    "peaksAfter": 177,
+    "degenerate": 0
+  },
+  {
+    "id": "16",
+    "before": 896,
+    "after": 4160,
+    "peaksBefore": 41,
+    "peaksAfter": 49,
+    "degenerate": 0
+  }
+]
